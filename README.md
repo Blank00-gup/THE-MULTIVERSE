@@ -3,7 +3,7 @@
 [![How to run](https://img.shields.io/badge/How%20to%20run-brightgreen?style=for-the-badge)](#how-to-run)
 # 🌌 THE MULTIVERSE (C++ Project)
 
-Welcome to **THE MULTIVERSE**, a console-based C++ game collection created as a fun experimental project.  
+Welcome to **THE MULTIVERSE**, a coole-based C++ game collection created as a fun experimental project.  
 It includes multiple mini-games, interactive story sections, and simple RPG-style battles.
 
 ---
